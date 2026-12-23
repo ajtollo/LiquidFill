@@ -6,7 +6,7 @@ Fills any sprite with liquid that sloshes when the object moves and stays level 
 
 The demo is a potion shelf with bottles you can drag.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#liquid-fill)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#liquid-fill)**
 
 ## Looks
 
