@@ -1,0 +1,1 @@
+{ "name": "LiquidFill.Demo", "references": ["LiquidFill", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

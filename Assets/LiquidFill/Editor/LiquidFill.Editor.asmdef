@@ -1,0 +1,1 @@
+{ "name": "LiquidFill.Editor", "references": ["LiquidFill", "LiquidFill.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
